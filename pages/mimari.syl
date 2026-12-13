@@ -1,0 +1,12 @@
+# -*- coding: syl -*-
+# mimari.syl — Shard Mimarisi & Atomik Yazma
+# Versiyon: 2.65 — Mustafa SOYLU
+
+SITE_ADI Shard Mimarisi & Atomik Yazma
+REPO_URL https://github.com/mustafa-soylu-full-stack-developer/sylambar
+
+BASLIK "Shard Mimarisi & Atomik Yazma"
+METIN "Bu sayfa SYL ekosistemi ile gelistirilmistir."
+METIN "Kaynak: pages/mimari.syl"
+
+FOOTER
